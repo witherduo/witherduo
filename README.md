@@ -15,6 +15,9 @@
 IMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIES
 <img width="1200" height="68" alt="1000182673" src="https://github.com/user-attachments/assets/3dae205a-82fc-4d2c-aef7-cc8a63790204" />
 
+<img width="772" height="207" alt="Captura de tela 2026-11-20 154015" src="https://github.com/user-attachments/assets/d6ac77fe-1fcb-49f4-a7e9-24bc196a8222" />
+holy line
+
 <img width="1080" height="737" alt="1000202442" src="https://github.com/user-attachments/assets/d3cb3fec-f2af-47c6-ad42-f989c837a3ec" />
 
 MY SCAR AND MY JIMMY!! ILOVEYALL AND MISS YALL SM♡♡♡ my forever bam<33333
