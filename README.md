@@ -15,7 +15,7 @@
 IMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIES
 <img width="1200" height="68" alt="1000182673" src="https://github.com/user-attachments/assets/3dae205a-82fc-4d2c-aef7-cc8a63790204" />
 
-<img width="788" height="337" alt="Captura de tela 2026-11-22 145208" src="https://github.com/user-attachments/assets/a8fa6bff-09ad-4f69-93f3-d08793f18384" />
+<img width="655" height="402" alt="Captura de tela 2026-11-22 151744" src="https://github.com/user-attachments/assets/e493c40e-da9b-4a27-9169-dfd6e1d5e843" />
 <img width="665" height="377" alt="Captura de tela 2026-11-22 150943" src="https://github.com/user-attachments/assets/87eca663-cfdb-48ae-a5bd-758fe8d5a1a3" />
 SWEET HERMITHILL OF MINE
 <img width="1080" height="737" alt="1000202442" src="https://github.com/user-attachments/assets/d3cb3fec-f2af-47c6-ad42-f989c837a3ec" />
