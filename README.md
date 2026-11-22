@@ -17,7 +17,8 @@ IMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIE
 
 <img width="665" height="377" alt="Captura de tela 2026-11-22 150943" src="https://github.com/user-attachments/assets/e55736b1-4b87-45ce-a074-7ea29e68789e" />
 <img width="655" height="402" alt="Captura de tela 2026-11-22 151744" src="https://github.com/user-attachments/assets/e493c40e-da9b-4a27-9169-dfd6e1d5e843" />
-SWEET HERMITHILL OF MINE
+
+SWEET HERMITHILL OF MINE <333 love yall
 <img width="1080" height="737" alt="1000202442" src="https://github.com/user-attachments/assets/d3cb3fec-f2af-47c6-ad42-f989c837a3ec" />
 
 MY SCAR AND MY JIMMY!! ILOVEYALL AND MISS YALL SM♡♡♡ my forever bam<33333
