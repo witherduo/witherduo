@@ -15,6 +15,8 @@
 IMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIESIMPULSEPLEASEWINALIFESERIES
 <img width="1200" height="68" alt="1000182673" src="https://github.com/user-attachments/assets/3dae205a-82fc-4d2c-aef7-cc8a63790204" />
 
+<img width="942" height="148" alt="Captura de tela 2026-12-01 184619" src="https://github.com/user-attachments/assets/fcd27518-a5dd-4127-9eaf-ff6287cc7bb2" />
+
 <img width="665" height="377" alt="Captura de tela 2026-11-22 150943" src="https://github.com/user-attachments/assets/e55736b1-4b87-45ce-a074-7ea29e68789e" />
 <img width="655" height="402" alt="Captura de tela 2026-11-22 151744" src="https://github.com/user-attachments/assets/e493c40e-da9b-4a27-9169-dfd6e1d5e843" />
 
