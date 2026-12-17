@@ -6,6 +6,8 @@
  ᝰ.ᐟ you can call me bitto or pulse, nice to meet ya! Im usually hanging out with my friends, but always feel free to c+h w me! ( *ˊᵕˋ) I LOVEVE interacting and getting to know ppl. I tend to type in all caps, but I try to match the way the person I'm talking to texts!! I also use tone indicators alot I fear. My english is good at best, so dont mind if I make grammar mistakes. I dont have many boundaries, but dni if you're over 20+ and basic criteria,, for more check my links!! TALK TO ME ON TWTT!!
   Remember to always treat others like you want to be treated, spread kindness <3!! TY FOR READING AND HAVE A GOOD DAY!! ᝰ.ᐟ
   <img width="1200" height="68" alt="1000182674" src="https://github.com/user-attachments/assets/7b871c56-1357-42b4-972b-ecc20c234da8" />
+<333
+<img width="908" height="135" alt="1000370902" src="https://github.com/user-attachments/assets/bd8294ee-dd06-475e-9a1b-54eef16d8807" />
 
   ![1000181367](https://github.com/user-attachments/assets/cdb16649-aff5-4f24-a5c8-9589de012379)
 ![1000181368](https://github.com/user-attachments/assets/41facadc-5a31-4b0e-acfd-5401da22e1ae)
