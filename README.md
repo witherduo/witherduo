@@ -35,6 +35,8 @@ MY SCAR AND MY JIMMY!! ILOVEYALL AND MISS YALL SM♡♡♡ my forever bam<33333
   <img width="800" height="563" alt="1000370844" src="https://github.com/user-attachments/assets/3d6ce6b6-b5eb-4e54-bedc-18667585ee7b" />
 (help me find this artist PLEASE)
 
+<img width="1079" height="926" alt="1000375214" src="https://github.com/user-attachments/assets/d2e08d2f-5c56-468d-ad1f-3d37bc0697d1" />
+
 ![](https://komarev.com/ghpvc/?username=witherduo&color=green)
 <!--
 **witherduo/witherduo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
